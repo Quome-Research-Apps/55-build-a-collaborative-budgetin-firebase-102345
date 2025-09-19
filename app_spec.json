@@ -1,0 +1,1 @@
+{"name": "55-build-a-collaborative-budgetin-firebase-102345", "spec": {"port": 8000, "containers": [{"image": "", "name": "55-build-a-collaborative-budgetin-firebase-102345", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
